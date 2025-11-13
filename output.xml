@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.2 on win32)" generated="2025-11-13T18:14:26.031923" rpa="false" schemaversion="5">
+<suite id="s1" name="Teste1" source="C:\Users\junior.souza\Desktop\QA\teste1.robot">
+<kw name="Abrir Navegador Na Home" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-13T18:14:27.308109" level="INFO">Opening browser 'chrome' to base url 'https://www.amazon.com.br'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-13T18:14:27.307799" elapsed="15.919111"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-13T18:14:43.254956" elapsed="0.126777"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2025-11-13T18:14:43.382038" elapsed="0.021467"/>
+</kw>
+<status status="PASS" start="2025-11-13T18:14:27.304438" elapsed="16.099369"/>
+</kw>
+<test id="s1-t1" name="Caso de teste Exemplo" line="15">
+<kw name="Pesquisar por celulares">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${SEARCH_BOX}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-13T18:14:43.406305" elapsed="0.333305"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-13T18:14:43.740544" level="INFO">Typing text 'celulares' into text field 'id=twotabsearchtextbox'.</msg>
+<arg>${SEARCH_BOX}</arg>
+<arg>celulares</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-13T18:14:43.740083" elapsed="0.315708"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-13T18:14:44.056202" level="INFO">Clicking element 'id=nav-search-submit-button'.</msg>
+<arg>${SEARCH_BTN}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-13T18:14:44.055982" elapsed="0.383470"/>
+</kw>
+<status status="PASS" start="2025-11-13T18:14:43.405726" elapsed="1.033903"/>
+</kw>
+<kw name="Validar o resultado">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${RESULTS_SLOT}</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-13T18:14:44.440468" elapsed="4.685915"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2025-11-13T18:14:49.141725" level="INFO">Current page contains element 'css=div.s-main-slot'.</msg>
+<arg>${RESULTS_SLOT}</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2025-11-13T18:14:49.126580" elapsed="0.015271"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-11-13T18:14:49.261953" level="INFO">Current page contains text 'celular'.</msg>
+<arg>celular</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-11-13T18:14:49.142030" elapsed="0.120041"/>
+</kw>
+<status status="PASS" start="2025-11-13T18:14:44.440126" elapsed="4.822067"/>
+</kw>
+<doc>Abre a Amazon, pesquisa por "celulares" e valida resultado</doc>
+<status status="PASS" start="2025-11-13T18:14:43.404093" elapsed="5.858546"/>
+</test>
+<doc>Teste exemplo: pesquisar celulares na Amazon</doc>
+<status status="PASS" start="2025-11-13T18:14:26.035651" elapsed="23.228374"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Teste1" id="s1" pass="1" fail="0" skip="0">Teste1</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
